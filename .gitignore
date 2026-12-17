@@ -1,0 +1,7 @@
+/bin/
+*.pem
+*.conf
+*.key
+*.json
+psk
+psk.*

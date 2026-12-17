@@ -1,0 +1,4 @@
+# <interface> <client certificate, relative to /usr/local/etc/pq-proton> [fib]
+wg1 cert-wg1.pem
+# A second tunnel needs its own routing table (fib 1, 2, ...):
+# wg2 cert-wg2.pem 1

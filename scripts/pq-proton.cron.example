@@ -1,0 +1,4 @@
+# /usr/local/etc/cron.d/pq-proton.cron
+SHELL=/bin/sh
+PATH=/sbin:/bin:/usr/sbin:/usr/bin:/usr/local/bin:/usr/local/sbin
+* * * * * root /usr/bin/lockf -t 0 /var/run/pq-proton.lock /usr/local/opnsense/scripts/pq-proton/pq-proton.sh >/dev/null 2>&1
