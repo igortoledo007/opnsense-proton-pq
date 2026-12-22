@@ -150,3 +150,14 @@ were written from scratch.
 ## License
 
 GPL-3.0-or-later. See `LICENSE.md`.
+
+## Signature
+
+Every release file has a detached Ed25519 signature beside it (`<file>.sig`), made with the key in
+[igortoledo-pkg.pub](igortoledo-pkg.pub). SHA-256 of the public key (DER):
+`f4b8106502ac77152453e15664e876e3e3490d6225cbb8d5ab3df3dc4b52c521`. To check it, with the OpenSSL that ships with
+OPNsense:
+
+```sh
+openssl pkeyutl -verify -rawin -pubin -inkey igortoledo-pkg.pub -in <file> -sigfile <file>.sig
+```
