@@ -1,6 +1,6 @@
 # opnsense-proton-pq
 
-[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=igortoledo007_opnsense-proton-pq&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=igortoledo007_opnsense-proton-pq)
+[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=igortoledo007_opnsense-proton-pq&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=igortoledo007_opnsense-proton-pq) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/igortoledo007/opnsense-proton-pq/badge)](https://scorecard.dev/viewer/?uri=github.com/igortoledo007/opnsense-proton-pq)
 
 Post-quantum pre-shared keys for Proton VPN WireGuard tunnels configured by hand, on OPNsense (FreeBSD) and Linux.
 
